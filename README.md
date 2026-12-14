@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Xero Custom Invoice & Report Templates](https://xero.com)**  
-
-  Cloud accounting suite offering DOCX-based custom branding themes for invoices, credit notes, statements, and tailored P&L/Balance Sheet report layouts.
-
-
-
-- **[Intuit QuickBooks Online](https://intuit.com)**  
-
-  Small-business cloud accounting platform featuring customizable invoice/estimate templates, custom logo/color themes, and configurable financial statement layouts.
-
-
-
-- **[FreshBooks](https://freshbooks.com)**  
-
-  Invoicing and accounting software built for service businesses with modern, customizable invoice templates, automated payment reminders, and client statements.
-
-
-
-- **[Zoho Invoice](https://zoho.com)**  
-
-  Free cloud invoicing solution offering a gallery of customizable multi-currency invoice, quote, and payment receipt templates with GST/VAT compliance.
-
-
-
-- **[Invoice Ninja (Hosted Cloud)](https://invoiceninja.com)**  
-
-  Hosted version of the open-source invoicing suite featuring a live HTML/CSS custom template designer for invoices, quotes, statements, and delivery notes.
-
-
-
-- **[Wave](https://waveapps.com)**  
-
-  Cloud accounting and invoicing platform for freelancers and micro-businesses offering clean, customizable invoice templates and instant payment links.
-
-
-
-- **[PandaDoc](https://pandadoc.com)**  
-
-  Document automation and proposal platform featuring drag-and-drop financial quote templates, interactive pricing tables, e-signatures, and payment collection.
-
-
-
-- **[Harvest](https://getharvest.com)**  
-
-  Time-tracking and invoicing platform turning tracked project hours and expenses into clean, customizable client invoices and project budget reports.
-
-
-
-- **[HoneyBook](https://honeybook.com)**  
-
-  Clientflow management platform for independent businesses combining branded invoice templates, interactive payment schedules, contracts, and financial reports.
-
-
-
-- **[Bonsai](https://hellobonsai.com)**  
-
-  All-in-one freelance and agency business suite offering customizable invoice, proposal, and expense report templates with automated tax summaries.
+| Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| --- | --- | --- | --- | --- |
+| **[Intuit QuickBooks Online](https://intuit.com)** | Small-business cloud accounting platform featuring customizable invoice/estimate templates, custom logo/color themes, and configurable financial statement layouts. | Solopreneur ~$20/mo; Simple Start $38/mo | Permanent Free plan: 1 user, 1 bank account, 2 custom invoices/mo, 3 basic reports; 30-day free trial on paid plans | ~$75B–$105B market cap ($21.45B annual revenue) |
+| **[Zoho Invoice](https://zoho.com)** | Free cloud invoicing solution offering a gallery of customizable multi-currency invoice, quote, and payment receipt templates with GST/VAT compliance. | $0/mo (Forever Free) | Forever Free: up to 2 users, 500 invoices/year, 3 active projects | ~$12B–$12.5B private valuation (~$1.5B annual revenue) |
+| **[Xero Custom Invoice & Report Templates](https://xero.com)** | Cloud accounting suite offering DOCX-based custom branding themes for invoices, credit notes, statements, and tailored P&L/Balance Sheet report layouts. | Early plan ~$27/mo (capped at 20 invoices/quotes & 5 bills/mo) | 30-day free trial (full sandbox access, no credit card required; becomes read-only after 30 days) | Publicly traded (ASX: XRO); 5M+ subscribers |
+| **[HoneyBook](https://honeybook.com)** | Clientflow management platform for independent businesses combining branded invoice templates, interactive payment schedules, contracts, and financial reports. | Starter $29/mo billed annually ($36/mo monthly) | 7-day free trial (full feature access, no credit card required) | $2.4B valuation ($140M ARR) |
+| **[PandaDoc](https://pandadoc.com)** | Document automation and proposal platform featuring drag-and-drop financial quote templates, interactive pricing tables, e-signatures, and payment collection. | Starter $19/user/mo billed annually ($35/user/mo monthly) | Free plan: 5 documents/mo, 2 recipients/doc, 5 templates; 14-day free trial on Starter | $1B valuation ($100M ARR) |
+| **[Wave](https://waveapps.com)** | Cloud accounting and invoicing platform for freelancers and micro-businesses offering clean, customizable invoice templates and instant payment links. | Pro $19/mo ($190/yr) | Starter $0/mo forever: unlimited invoices/estimates, no automatic bank feeds or OCR receipt scanning | Acquired by H&R Block for $405M |
+| **[Harvest](https://getharvest.com)** | Time-tracking and invoicing platform turning tracked project hours and expenses into clean, customizable client invoices and project budget reports. | Teams $9/seat/mo billed annually ($11/seat/mo monthly) | Forever Free: 1 seat, max 2 active projects | ~$120M–$150M+ est. ARR (acquired by Bending Spoons) |
+| **[FreshBooks](https://freshbooks.com)** | Invoicing and accounting software built for service businesses with modern, customizable invoice templates, automated payment reminders, and client statements. | Lite ~$20.70/mo billed annually (~$23/mo monthly; max 5 clients) | 30-day free trial (full feature access, no credit card required) | Private ($130M Series E; unicorn-era valuation) |
+| **[Bonsai](https://hellobonsai.com)** | All-in-one freelance and agency business suite offering customizable invoice, proposal, and expense report templates with automated tax summaries. | Basic $9/user/mo billed annually ($15/user/mo monthly); Essentials $19/user/mo for invoicing | 7-day free trial (full access, credit card required upfront) | Acquired by Zoom (undisclosed standalone valuation; 500k+ users) |
+| **[Invoice Ninja (Hosted Cloud)](https://invoiceninja.com)** | Hosted version of the open-source invoicing suite featuring a live HTML/CSS custom template designer for invoices, quotes, statements, and delivery notes. | Ninja Pro $14/mo ($140/yr) | Forever Free: max 5 clients, unlimited invoices, 4 templates, platform branding | Bootstrapped private company (undisclosed valuation; 200k+ businesses) |
 
 
 
