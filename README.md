@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Custom-Financial-Report-Templates/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Custom-Financial-Report-Templates?style=flat-square" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Custom-Financial-Report-Templates/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Custom-Financial-Report-Templates?style=flat-square" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Custom-Financial-Report-Templates/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -60,66 +60,66 @@ The sector is **moderately fragmented** rather than winner-take-all: horizontal 
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
-- **[Playwright](https://github.com/microsoft/playwright)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/playwright?style=social&color=white)](https://github.com/microsoft/playwright/stargazers)  
+- **[Playwright](https://github.com/microsoft/playwright)** [![GitHub_Stars](https://img.shields.io/github/stars/microsoft/playwright?style=social&color=white)](https://github.com/microsoft/playwright/stargazers)  
   Cross-browser automation framework widely used for headless Chromium rendering of Tailwind CSS HTML invoice templates and financial dashboards into pixel-perfect PDFs.
 
-- **[Puppeteer](https://github.com/puppeteer/puppeteer)** [![GitHub stars](https://img.shields.io/github/stars/puppeteer/puppeteer?style=social&color=white)](https://github.com/puppeteer/puppeteer/stargazers)  
+- **[Puppeteer](https://github.com/puppeteer/puppeteer)** [![GitHub_Stars](https://img.shields.io/github/stars/puppeteer/puppeteer?style=social&color=white)](https://github.com/puppeteer/puppeteer/stargazers)  
   Node.js library providing a high-level API to control headless Chrome/Chromium for generating print-ready PDF invoices, statements, and financial packs from HTML/CSS.
 
-- **[Typst](https://github.com/typst/typst)** [![GitHub stars](https://img.shields.io/github/stars/typst/typst?style=social&color=white)](https://github.com/typst/typst/stargazers)  
+- **[Typst](https://github.com/typst/typst)** [![GitHub_Stars](https://img.shields.io/github/stars/typst/typst?style=social&color=white)](https://github.com/typst/typst/stargazers)  
   Modern, ultra-fast open-source markup-based typesetting system ideal for programmable, version-controlled invoice templates, financial statements, and quantitative reports.
 
-- **[Odoo (QWeb Report & Studio Layout Engine)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo (QWeb Report & Studio Layout Engine)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source business suite using XML/QWeb templates to customize multi-language invoices, Balance Sheets, P&L statements, and branded PDF headers/footers.
 
-- **[ERPNext (Frappe Print Format Builder)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext (Frappe Print Format Builder)](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   Full-featured open-source ERP offering a drag-and-drop Print Format Builder and Jinja2/HTML templating for custom GST/VAT invoices, financial statements, and purchase orders.
 
-- **[React-PDF (`@react-pdf/renderer`)](https://github.com/diegomura/react-pdf)** [![GitHub stars](https://img.shields.io/github/stars/diegomura/react-pdf?style=social&color=white)](https://github.com/diegomura/react-pdf/stargazers)  
+- **[React-PDF (`@react-pdf/renderer`)](https://github.com/diegomura/react-pdf)** [![GitHub_Stars](https://img.shields.io/github/stars/diegomura/react-pdf?style=social&color=white)](https://github.com/diegomura/react-pdf/stargazers)  
   Declarative React component library enabling frontend and full-stack developers to build dynamic, reusable PDF invoice and financial statement templates in JSX/TSX.
 
-- **[ExcelJS](https://github.com/exceljs/exceljs)** [![GitHub stars](https://img.shields.io/github/stars/exceljs/exceljs?style=social&color=white)](https://github.com/exceljs/exceljs/stargazers)  
+- **[ExcelJS](https://github.com/exceljs/exceljs)** [![GitHub_Stars](https://img.shields.io/github/stars/exceljs/exceljs?style=social&color=white)](https://github.com/exceljs/exceljs/stargazers)  
   Node.js workbook manager for reading, manipulating, and styling multi-tab XLSX financial models, variance reports, and automated spreadsheet templates.
 
-- **[QuestPDF](https://github.com/QuestPDF/QuestPDF)** [![GitHub stars](https://img.shields.io/github/stars/QuestPDF/QuestPDF?style=social&color=white)](https://github.com/QuestPDF/QuestPDF/stargazers)  
+- **[QuestPDF](https://github.com/QuestPDF/QuestPDF)** [![GitHub_Stars](https://img.shields.io/github/stars/QuestPDF/QuestPDF?style=social&color=white)](https://github.com/QuestPDF/QuestPDF/stargazers)  
   Modern open-source .NET C# library offering a fluent, strongly typed layout engine specifically designed for generating complex invoices, receipts, and financial reports.
 
-- **[Gotenberg](https://github.com/gotenberg/gotenberg)** [![GitHub stars](https://img.shields.io/github/stars/gotenberg/gotenberg?style=social&color=white)](https://github.com/gotenberg/gotenberg/stargazers)  
+- **[Gotenberg](https://github.com/gotenberg/gotenberg)** [![GitHub_Stars](https://img.shields.io/github/stars/gotenberg/gotenberg?style=social&color=white)](https://github.com/gotenberg/gotenberg/stargazers)  
   Docker-powered stateless API converting HTML, Markdown, Word, and Excel templates into pixel-perfect PDF invoices, financial statements, and board packs via Chromium and LibreOffice.
 
-- **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
+- **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** [![GitHub_Stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
   Leading open-source invoicing, quote-to-cash, and billing platform featuring a full live HTML/CSS/Twig custom template editor for invoices, quotes, credit notes, and statements.
 
-- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub_Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
   Free, open-source online accounting software supporting customizable invoice/bill themes, multi-currency financial report templates, and double-entry statements.
 
-- **[WeasyPrint](https://github.com/Kozea/WeasyPrint)** [![GitHub stars](https://img.shields.io/github/stars/Kozea/WeasyPrint?style=social&color=white)](https://github.com/Kozea/WeasyPrint/stargazers)  
+- **[WeasyPrint](https://github.com/Kozea/WeasyPrint)** [![GitHub_Stars](https://img.shields.io/github/stars/Kozea/WeasyPrint?style=social&color=white)](https://github.com/Kozea/WeasyPrint/stargazers)  
   Popular open-source visual rendering engine converting HTML5 and CSS Paged Media templates directly into high-resolution, print-ready PDF invoices and financial reports.
 
-- **[Crater Invoice](https://github.com/crater-invoice/crater)** [![GitHub stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers)  
+- **[Crater Invoice](https://github.com/crater-invoice/crater)** [![GitHub_Stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers)  
   Open-source invoicing web and mobile application built on Laravel and Vue featuring customizable Blade PDF invoice templates, tax breakdowns, and expense reports.
 
-- **[Dolibarr ERP & CRM](https://github.com/Dolibarr/dolibarr)** [![GitHub stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
+- **[Dolibarr ERP & CRM](https://github.com/Dolibarr/dolibarr)** [![GitHub_Stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
   Lightweight, modular open-source ERP featuring customizable ODT and TCPDF/FPDF templates for commercial proposals, invoices, credit notes, and VAT summaries.
 
-- **[Evidence](https://github.com/evidence-dev/evidence)** [![GitHub stars](https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white)](https://github.com/evidence-dev/evidence/stargazers)  
+- **[Evidence](https://github.com/evidence-dev/evidence)** [![GitHub_Stars](https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white)](https://github.com/evidence-dev/evidence/stargazers)  
   Code-driven analytical reporting framework combining SQL queries and Markdown templates to build reusable, Git-versioned financial report packs and executive dashboards.
 
-- **[Kill Bill](https://github.com/killbill/killbill)** [![GitHub stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
+- **[Kill Bill](https://github.com/killbill/killbill)** [![GitHub_Stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
   Open-source subscription billing and payments platform supporting customizable Mustache/HTML invoice templates, multi-currency tax line items, and dunning notices.
 
-- **[Fava (Beancount)](https://github.com/beancount/fava)** [![GitHub stars](https://img.shields.io/github/stars/beancount/fava?style=social&color=white)](https://github.com/beancount/fava/stargazers)  
+- **[Fava (Beancount)](https://github.com/beancount/fava)** [![GitHub_Stars](https://img.shields.io/github/stars/beancount/fava?style=social&color=white)](https://github.com/beancount/fava/stargazers)  
   Web interface for Beancount plain-text accounting featuring customizable financial statement templates and query-driven balance sheet and income reports.
 
-- **[Carbone](https://github.com/CarboneIO/carbone)** [![GitHub stars](https://img.shields.io/github/stars/CarboneIO/carbone?style=social&color=white)](https://github.com/CarboneIO/carbone/stargazers)  
+- **[Carbone](https://github.com/CarboneIO/carbone)** [![GitHub_Stars](https://img.shields.io/github/stars/CarboneIO/carbone?style=social&color=white)](https://github.com/CarboneIO/carbone/stargazers)  
   High-speed open-source template engine merging JSON financial data into DOCX, XLSX, ODT, and PDF templates without writing imperative layout code.
 
-- **[SolidInvoice](https://github.com/SolidInvoice/SolidInvoice)** [![GitHub stars](https://img.shields.io/github/stars/SolidInvoice/SolidInvoice?style=social&color=white)](https://github.com/SolidInvoice/SolidInvoice/stargazers)  
+- **[SolidInvoice](https://github.com/SolidInvoice/SolidInvoice)** [![GitHub_Stars](https://img.shields.io/github/stars/SolidInvoice/SolidInvoice?style=social&color=white)](https://github.com/SolidInvoice/SolidInvoice/stargazers)  
   Simple, self-hosted open-source invoicing and client management system allowing full Twig template customization for quotes, invoices, and payment receipts.
 
-- **[Invopop (GOBL — Go Business Language)](https://github.com/invopop/gobl)** [![GitHub stars](https://img.shields.io/github/stars/invopop/gobl?style=social&color=white)](https://github.com/invopop/gobl/stargazers)  
+- **[Invopop (GOBL — Go Business Language)](https://github.com/invopop/gobl)** [![GitHub_Stars](https://img.shields.io/github/stars/invopop/gobl?style=social&color=white)](https://github.com/invopop/gobl/stargazers)  
   Open-source Go library and structured schema engine for generating standardized digital invoice templates (PEPPOL, Factur-X, ZUGFeRD, CFDI, ZATCA) alongside human-readable PDFs.
 
 **Frameworks for building custom systems**: Combine **Invoice Ninja** or **ERPNext** (billing & ledger source), **WeasyPrint / Gotenberg / React-PDF** (pixel-perfect HTML/CSS-to-PDF rendering), **Invopop GOBL** (structured e-invoice compliance), and **Evidence** (interactive SQL + Markdown financial report templates) for a sovereign Custom Financial Report Templates stack.
