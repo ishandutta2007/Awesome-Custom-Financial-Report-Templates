@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Awesome Custom Financial Report Templates Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="50%" stop-color="#111c33"/>
+      <stop offset="100%" stop-color="#0f293a"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94a3b8" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Background Orbs (behind text) -->
+  <circle cx="180" cy="90" r="170" fill="url(#orb1)">
+    <animate attributeName="cx" values="180;230;180" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="90;120;90" dur="10s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1020" cy="240" r="190" fill="url(#orb2)">
+    <animate attributeName="cx" values="1020;960;1020" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="240;200;240" dur="12s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Subtle Animated Financial Chart / Document Motif on Right (low opacity, behind foreground) -->
+  <g transform="translate(880, 55)" opacity="0.22">
+    <rect x="0" y="0" width="250" height="210" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+    <rect x="20" y="22" width="110" height="10" rx="5" fill="#38bdf8"/>
+    <rect x="20" y="42" width="70" height="6" rx="3" fill="#94a3b8"/>
+    <!-- Animated Bars -->
+    <rect x="25" y="130" width="24" height="55" rx="4" fill="#38bdf8">
+      <animate attributeName="height" values="55;75;55" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="130;110;130" dur="4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="65" y="105" width="24" height="80" rx="4" fill="#34d399">
+      <animate attributeName="height" values="80;50;80" dur="4.5s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="105;135;105" dur="4.5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="105" y="90" width="24" height="95" rx="4" fill="#818cf8">
+      <animate attributeName="height" values="95;110;95" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="90;75;90" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="145" y="115" width="24" height="70" rx="4" fill="#38bdf8">
+      <animate attributeName="height" values="70;95;70" dur="3.8s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="115;90;115" dur="3.8s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="185" y="80" width="24" height="105" rx="4" fill="#34d399">
+      <animate attributeName="height" values="105;80;105" dur="4.2s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="80;105;80" dur="4.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Foreground Title & Subtitle (always crisp and unobstructed) -->
+  <g transform="translate(64, 96)">
+    <rect x="0" y="-28" width="96" height="4" rx="2" fill="url(#accentLine)"/>
+    <text x="0" y="18" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="38" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Awesome Custom Financial
+    </text>
+    <text x="0" y="64" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="38" font-weight="800" fill="#38bdf8" letter-spacing="-0.5">
+      Report Templates
+    </text>
+    <text x="0" y="106" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="18" font-weight="400" fill="#cbd5e1">
+      Curated SaaS Platforms &amp; Open-Source Engines for Invoices, Statements &amp; PDF Reports
+    </text>
+
+    <!-- Feature Pills -->
+    <g transform="translate(0, 132)">
+      <rect x="0" y="0" width="142" height="28" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.5"/>
+      <text x="71" y="19" text-anchor="middle" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" fill="#e2e8f0">Invoice Templates</text>
+
+      <rect x="154" y="0" width="140" height="28" rx="14" fill="#1e293b" stroke="#34d399" stroke-opacity="0.5"/>
+      <text x="224" y="19" text-anchor="middle" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" fill="#e2e8f0">HTML/CSS to PDF</text>
+
+      <rect x="306" y="0" width="150" height="28" rx="14" fill="#1e293b" stroke="#818cf8" stroke-opacity="0.5"/>
+      <text x="381" y="19" text-anchor="middle" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" fill="#e2e8f0">E-Invoice Schemas</text>
+    </g>
+  </g>
+</svg>

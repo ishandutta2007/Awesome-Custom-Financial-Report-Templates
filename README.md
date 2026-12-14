@@ -1,46 +1,47 @@
-# Awesome-Custom-Financial-Report-Templates
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Custom Financial Report Templates Banner" width="100%" />
+</p>
 
-## Top Custom Financial Report Templates Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Custom-Financial-Report-Templates/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Custom-Financial-Report-Templates?style=flat-square" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Custom-Financial-Report-Templates/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🧾 Awesome Custom Financial Report Templates
 
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on Custom Invoice & Statement Templates, HTML/CSS-to-PDF Rendering Engines, Branded Billing Documents, E-Invoice XML Layouts & Financial Pack Generators*  
+> **Curated List of SaaS Platforms & Open-Source Engines for Custom Financial Report Templates, Invoice Builders, HTML/CSS-to-PDF Rendering, Branded Billing Documents & E-Invoice XML Layouts**
 
 **Last updated: December 2026**
 
+This repository tracks notable **SaaS platforms** and **open-source projects** for **Custom Financial Report Templates**. These tools enable finance teams, freelancers, accountants, and SaaS billing engines to design white-labeled invoice templates, custom P&L and Balance Sheet layouts, branded quotes/proposals, localized tax receipts (GST/VAT/Sales Tax), and automated PDF/HTML financial documents.
 
+**Keywords:** `custom financial report templates`, `invoice template generator`, `html to pdf invoice`, `open source invoicing`, `e-invoice xml`, `factur-x`, `peppol`, `financial statement builder`, `saas billing templates`
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Custom Financial Report Templates**. These tools enable finance teams, freelancers, and SaaS billing engines to design white-labeled invoice templates, custom P&L and financial statement layouts, branded quotes/proposals, localized tax receipts (GST/VAT/Sales Tax), and automated PDF/HTML financial documents.
+---
 
+## 📑 Table of Contents
 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
 
-**Examples** include Xero Custom Invoice Templates, FreshBooks, QuickBooks Online, Wave, Zoho Invoice, Invoice Ninja, PandaDoc, Harvest, HoneyBook, and Bonsai (the category leaders). 
+---
 
+## 📊 Sector Overview & Market Dynamics
 
+The global accounting, invoicing, and financial reporting software market is valued at **$15B–$20B+ annually** and continues to grow steadily as SMBs, freelancers, and enterprises automate billing, tax compliance (e-invoicing mandates like PEPPOL, Factur-X, and ZATCA), and real-time financial reporting.
 
-**Open-source emphasis**: This section is heavily expanded with every major active project for open-source invoicing platforms with custom HTML/CSS/Twig template editors (`Invoice Ninja`, `Crater`, `SolidInvoice`, `Kill Bill`), ERP print-format & QWeb report builders (`ERPNext`, `Odoo`, `Akaunting`, `Dolibarr`), HTML/Markdown/JSON-to-PDF financial document generators (`WeasyPrint`, `Gotenberg`, `Carbone`, `Typst`, `JasperReports`), and structured e-invoice template schemas (`Invopop GOBL`, `Factur-X / ZUGFeRD`) — ideal for developers, accountants, and FinTech builders creating pixel-perfect, self-hosted financial templates.
+The sector is **moderately fragmented** rather than winner-take-all: horizontal incumbents like **Intuit QuickBooks**, **Xero**, and **Zoho** command large SMB market shares, while specialized platforms (**PandaDoc**, **HoneyBook**, **Harvest**, **Wave**) and developer-first open-source engines (**Typst**, **Gotenberg**, **WeasyPrint**, **Invoice Ninja**) thrive in distinct niches such as agency clientflows, programmable PDF generation, and self-hosted compliance.
 
+---
 
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS / Hosted Platforms
 
 | Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
 | --- | --- | --- | --- | --- |
@@ -55,146 +56,95 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Bonsai](https://hellobonsai.com)** | All-in-one freelance and agency business suite offering customizable invoice, proposal, and expense report templates with automated tax summaries. | Basic $9/user/mo billed annually ($15/user/mo monthly); Essentials $19/user/mo for invoicing | 7-day free trial (full access, credit card required upfront) | Acquired by Zoom (undisclosed standalone valuation; 500k+ users) |
 | **[Invoice Ninja (Hosted Cloud)](https://invoiceninja.com)** | Hosted version of the open-source invoicing suite featuring a live HTML/CSS custom template designer for invoices, quotes, statements, and delivery notes. | Ninja Pro $14/mo ($140/yr) | Forever Free: max 5 clients, unlimited invoices, 4 templates, platform branding | Bootstrapped private company (undisclosed valuation; 200k+ businesses) |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+Sorted by GitHub star count (descending):
 
+- **[Playwright](https://github.com/microsoft/playwright)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/playwright?style=social&color=white)](https://github.com/microsoft/playwright/stargazers)  
+  Cross-browser automation framework widely used for headless Chromium rendering of Tailwind CSS HTML invoice templates and financial dashboards into pixel-perfect PDFs.
 
+- **[Puppeteer](https://github.com/puppeteer/puppeteer)** [![GitHub stars](https://img.shields.io/github/stars/puppeteer/puppeteer?style=social&color=white)](https://github.com/puppeteer/puppeteer/stargazers)  
+  Node.js library providing a high-level API to control headless Chrome/Chromium for generating print-ready PDF invoices, statements, and financial packs from HTML/CSS.
 
-- **[Invoice Ninja](https://github.com)**  
-
-  Leading open-source invoicing, quote-to-cash, and billing platform featuring a full live HTML/CSS/Twig custom template editor for invoices, quotes, credit notes, and statements.
-
-
-
-- **[ERPNext (Frappe Print Format Builder)](https://github.com)**  
-
-  Full-featured open-source ERP offering a drag-and-drop Print Format Builder and Jinja2/HTML templating for custom GST/VAT invoices, financial statements, and purchase orders.
-
-
-
-- **[Odoo (QWeb Report & Studio Layout Engine)](https://github.com)**  
-
-  Modular open-source business suite using XML/QWeb templates to customize multi-language invoices, Balance Sheets, P&L statements, and branded PDF headers/footers.
-
-
-
-- **[Crater Invoice](https://github.com)**  
-
-  Open-source invoicing web and mobile application built on Laravel and Vue featuring customizable Blade PDF invoice templates, tax breakdowns, and expense reports.
-
-
-
-- **[Akaunting](https://github.com)**  
-
-  Free, open-source online accounting software supporting customizable invoice/bill themes, multi-currency financial report templates, and double-entry statements.
-
-
-
-- **[SolidInvoice](https://github.com)**  
-
-  Simple, self-hosted open-source invoicing and client management system allowing full Twig template customization for quotes, invoices, and payment receipts.
-
-
-
-- **[Gotenberg](https://github.com)**  
-
-  Docker-powered stateless API converting HTML, Markdown, Word, and Excel templates into pixel-perfect PDF invoices, financial statements, and board packs via Chromium and LibreOffice.
-
-
-
-- **[WeasyPrint](https://github.com)**  
-
-  Popular open-source visual rendering engine converting HTML5 and CSS Paged Media templates directly into high-resolution, print-ready PDF invoices and financial reports.
-
-
-
-- **[Typst](https://github.com)**  
-
+- **[Typst](https://github.com/typst/typst)** [![GitHub stars](https://img.shields.io/github/stars/typst/typst?style=social&color=white)](https://github.com/typst/typst/stargazers)  
   Modern, ultra-fast open-source markup-based typesetting system ideal for programmable, version-controlled invoice templates, financial statements, and quantitative reports.
 
+- **[Odoo (QWeb Report & Studio Layout Engine)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+  Modular open-source business suite using XML/QWeb templates to customize multi-language invoices, Balance Sheets, P&L statements, and branded PDF headers/footers.
 
+- **[ERPNext (Frappe Print Format Builder)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+  Full-featured open-source ERP offering a drag-and-drop Print Format Builder and Jinja2/HTML templating for custom GST/VAT invoices, financial statements, and purchase orders.
 
-- **[Carbone](https://github.com)**  
-
-  High-speed open-source template engine merging JSON financial data into DOCX, XLSX, ODT, and PDF templates without writing imperative layout code.
-
-
-
-- **[JasperReports Library](https://github.com)**  
-
-  Enterprise open-source Java reporting engine supporting visual JRXML template design (`Jaspersoft Studio`) for complex multi-page financial statements, ledgers, and regulatory forms.
-
-
-
-- **[QuestPDF](https://github.com)**  
-
-  Modern open-source .NET C# library offering a fluent, strongly typed layout engine specifically designed for generating complex invoices, receipts, and financial reports.
-
-
-
-- **[React-PDF (`@react-pdf/renderer`)](https://github.com)**  
-
+- **[React-PDF (`@react-pdf/renderer`)](https://github.com/diegomura/react-pdf)** [![GitHub stars](https://img.shields.io/github/stars/diegomura/react-pdf?style=social&color=white)](https://github.com/diegomura/react-pdf/stargazers)  
   Declarative React component library enabling frontend and full-stack developers to build dynamic, reusable PDF invoice and financial statement templates in JSX/TSX.
 
+- **[ExcelJS](https://github.com/exceljs/exceljs)** [![GitHub stars](https://img.shields.io/github/stars/exceljs/exceljs?style=social&color=white)](https://github.com/exceljs/exceljs/stargazers)  
+  Node.js workbook manager for reading, manipulating, and styling multi-tab XLSX financial models, variance reports, and automated spreadsheet templates.
 
+- **[QuestPDF](https://github.com/QuestPDF/QuestPDF)** [![GitHub stars](https://img.shields.io/github/stars/QuestPDF/QuestPDF?style=social&color=white)](https://github.com/QuestPDF/QuestPDF/stargazers)  
+  Modern open-source .NET C# library offering a fluent, strongly typed layout engine specifically designed for generating complex invoices, receipts, and financial reports.
 
-- **[Invopop (GOBL — Go Business Language)](https://github.com)**  
+- **[Gotenberg](https://github.com/gotenberg/gotenberg)** [![GitHub stars](https://img.shields.io/github/stars/gotenberg/gotenberg?style=social&color=white)](https://github.com/gotenberg/gotenberg/stargazers)  
+  Docker-powered stateless API converting HTML, Markdown, Word, and Excel templates into pixel-perfect PDF invoices, financial statements, and board packs via Chromium and LibreOffice.
 
-  Open-source Go library and structured schema engine for generating standardized digital invoice templates (PEPPOL, Factur-X, ZUGFeRD, CFDI, ZATCA) alongside human-readable PDFs.
+- **[Invoice Ninja](https://github.com/invoiceninja/invoiceninja)** [![GitHub stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=social&color=white)](https://github.com/invoiceninja/invoiceninja/stargazers)  
+  Leading open-source invoicing, quote-to-cash, and billing platform featuring a full live HTML/CSS/Twig custom template editor for invoices, quotes, credit notes, and statements.
 
+- **[Akaunting](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+  Free, open-source online accounting software supporting customizable invoice/bill themes, multi-currency financial report templates, and double-entry statements.
 
+- **[WeasyPrint](https://github.com/Kozea/WeasyPrint)** [![GitHub stars](https://img.shields.io/github/stars/Kozea/WeasyPrint?style=social&color=white)](https://github.com/Kozea/WeasyPrint/stargazers)  
+  Popular open-source visual rendering engine converting HTML5 and CSS Paged Media templates directly into high-resolution, print-ready PDF invoices and financial reports.
 
-- **[Dolibarr ERP & CRM](https://github.com)**  
+- **[Crater Invoice](https://github.com/crater-invoice/crater)** [![GitHub stars](https://img.shields.io/github/stars/crater-invoice/crater?style=social&color=white)](https://github.com/crater-invoice/crater/stargazers)  
+  Open-source invoicing web and mobile application built on Laravel and Vue featuring customizable Blade PDF invoice templates, tax breakdowns, and expense reports.
 
+- **[Dolibarr ERP & CRM](https://github.com/Dolibarr/dolibarr)** [![GitHub stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
   Lightweight, modular open-source ERP featuring customizable ODT and TCPDF/FPDF templates for commercial proposals, invoices, credit notes, and VAT summaries.
 
-
-
-- **[Kill Bill](https://github.com)**  
-
-  Open-source subscription billing and payments platform supporting customizable Mustache/HTML invoice templates, multi-currency tax line items, and dunning notices.
-
-
-
-- **[Evidence](https://github.com)**  
-
+- **[Evidence](https://github.com/evidence-dev/evidence)** [![GitHub stars](https://img.shields.io/github/stars/evidence-dev/evidence?style=social&color=white)](https://github.com/evidence-dev/evidence/stargazers)  
   Code-driven analytical reporting framework combining SQL queries and Markdown templates to build reusable, Git-versioned financial report packs and executive dashboards.
 
+- **[Kill Bill](https://github.com/killbill/killbill)** [![GitHub stars](https://img.shields.io/github/stars/killbill/killbill?style=social&color=white)](https://github.com/killbill/killbill/stargazers)  
+  Open-source subscription billing and payments platform supporting customizable Mustache/HTML invoice templates, multi-currency tax line items, and dunning notices.
 
+- **[Fava (Beancount)](https://github.com/beancount/fava)** [![GitHub stars](https://img.shields.io/github/stars/beancount/fava?style=social&color=white)](https://github.com/beancount/fava/stargazers)  
+  Web interface for Beancount plain-text accounting featuring customizable financial statement templates and query-driven balance sheet and income reports.
 
-- **[Invoicify / Easy-Invoice & LaTeX Invoice Templates](https://github.com)**  
+- **[Carbone](https://github.com/CarboneIO/carbone)** [![GitHub stars](https://img.shields.io/github/stars/CarboneIO/carbone?style=social&color=white)](https://github.com/CarboneIO/carbone/stargazers)  
+  High-speed open-source template engine merging JSON financial data into DOCX, XLSX, ODT, and PDF templates without writing imperative layout code.
 
-  Minimalist, Git-friendly Pandoc + LaTeX / XeTeX invoice boilerplate generating crisp, typographically balanced financial invoices directly from YAML/Markdown metadata.
+- **[SolidInvoice](https://github.com/SolidInvoice/SolidInvoice)** [![GitHub stars](https://img.shields.io/github/stars/SolidInvoice/SolidInvoice?style=social&color=white)](https://github.com/SolidInvoice/SolidInvoice/stargazers)  
+  Simple, self-hosted open-source invoicing and client management system allowing full Twig template customization for quotes, invoices, and payment receipts.
 
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **[Puppeteer](https://github.com)** and **[Playwright](https://github.com)** for headless Chromium rendering of Tailwind CSS HTML invoice and financial dashboard templates to PDF.
-
-- **[Mustache](https://github.com)**, **[Handlebars](https://github.com)**, and **[Jinja2](https://github.com)** for clean logic-less and expressive variable binding inside HTML/XML financial templates.
-
-- **[Apache POI](https://github.com)** and **[SheetJS / ExcelJS](https://github.com)** for programmatically populating styled multi-tab Excel financial model and variance templates.
-
-- **[Beancount & Fava](https://github.com)** for customizable plain-text financial statement templates and query-driven balance sheet/income reports.
-
-- Many community **Factur-X / ZUGFeRD (PDF/A-3 + XML)** open-source libraries for embedding machine-readable e-invoice XML inside visual PDF templates.
-
-
+- **[Invopop (GOBL — Go Business Language)](https://github.com/invopop/gobl)** [![GitHub stars](https://img.shields.io/github/stars/invopop/gobl?style=social&color=white)](https://github.com/invopop/gobl/stargazers)  
+  Open-source Go library and structured schema engine for generating standardized digital invoice templates (PEPPOL, Factur-X, ZUGFeRD, CFDI, ZATCA) alongside human-readable PDFs.
 
 **Frameworks for building custom systems**: Combine **Invoice Ninja** or **ERPNext** (billing & ledger source), **WeasyPrint / Gotenberg / React-PDF** (pixel-perfect HTML/CSS-to-PDF rendering), **Invopop GOBL** (structured e-invoice compliance), and **Evidence** (interactive SQL + Markdown financial report templates) for a sovereign Custom Financial Report Templates stack.
 
+---
 
-
-## How to Contribute
-
-
+## 🤝 How to Contribute
 
 1. Fork the repo.
-
 2. Add/edit entries in `README.md` (follow existing format).
-
 3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Custom-Financial-Report-Templates&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Custom-Financial-Report-Templates&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Custom Financial Report Templates**! If you found this curated list helpful:
+
+- ⭐ **Star** this repository to help others discover it.
+- 🍴 **Fork** it to customize or contribute new templates and tools.
+- 📢 **Share** it with your finance, accounting, or developer community.
+- ☕ **Buy me a coffee / Sponsor**: [GitHub Sponsors — @ishandutta2007](https://github.com/sponsors/ishandutta2007)
